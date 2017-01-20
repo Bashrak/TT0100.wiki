@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![]http://fallout.wikia.com/wiki/Vault_Boy?file=Vault_boy_new_vegas.png)
+![](http://vignette2.wikia.nocookie.net/fallout/images/9/91/Vault_Boy_%28spy%29.jpg/revision/latest?cb=20111024190155)
 
 
 ### Tiedot
