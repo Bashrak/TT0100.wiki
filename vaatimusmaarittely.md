@@ -6,6 +6,7 @@
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmä kuva](#sidosryhmäkuva-stakeholder-map)
+* [Asiakasprofiilit](#asiakasprofiilit)
 * [Asiakaspolku](#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](#yleiset-käyttötapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
