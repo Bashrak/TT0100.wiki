@@ -13,7 +13,7 @@
 * [Palvelu MockUp](#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](#julkaisun-suunnitelma)
-* [Palvelun/ohjelmiston arkkitehtuuri]()
+* [Palvelun/ohjelmiston arkkitehtuuri](#palvelunohjelmiston-arkkitehtuuri)
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
