@@ -47,7 +47,7 @@
 ![](https://i.imgur.com/Rv606Yd.png)
 
 ## Asiakasprofiilit
-![Opiskelija](opiskelija)
+*[Opiskelija](opiskelija)
 
 ## Asiakaspolku (Customer Journey)
 
