@@ -48,7 +48,7 @@
 
 ## Asiakasprofiilit
 ###[Huono opiskelija](huono-opiskelija)
-###[Hyvä opiskilija](hyvä-opiskelija)
+###[Hyvä opiskielija](hyvä-opiskelija)
 
 
 ## Asiakaspolku (Customer Journey)
